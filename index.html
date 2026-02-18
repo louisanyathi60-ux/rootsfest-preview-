@@ -3,239 +3,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RootsFest 2026</title>
+<title>Roots Fest™</title>
 
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background-color: #FDFCDC;
-    color: #1C1C1C;
-}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#FDFCDC; color:#1C1C1C; line-height:1.6; }
 
 /* NAVIGATION */
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 10%;
-    background: #1B4332;
-    color: white;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:20px 10%; background:#1B4332; color:white;
 }
+nav h1 { font-weight:700; font-size:24px; }
+nav ul { list-style:none; display:flex; gap:30px; }
+nav a { color:white; text-decoration:none; font-weight:500; }
 
-nav h1 {
-    font-weight: 700;
-    font-size: 24px;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 30px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
-}
-
-/* HERO SECTION */
+/* HERO */
 .hero {
-    background: url('https://images.unsplash.com/photo-1506157786151-b8491531f063') center/cover no-repeat;
-    height: 90vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-    position: relative;
+  background:url('https://images.unsplash.com/photo-1506157786151-b8491531f063') center/cover no-repeat;
+  height:90vh; display:flex; align-items:center; justify-content:center; text-align:center;
+  color:white; position:relative;
 }
-
 .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.6);
+  content:""; position:absolute; inset:0; background:rgba(0,0,0,0.6);
 }
-
-.hero-content {
-    position: relative;
-    z-index: 2;
-}
-
-.hero h2 {
-    font-size: 60px;
-    font-weight: 700;
-}
-
-.hero p {
-    font-size: 20px;
-    margin: 20px 0;
-}
-
-.btn {
-    background: #F4A261;
-    color: white;
-    padding: 15px 35px;
-    border: none;
-    border-radius: 50px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
-.btn:hover {
-    background: #e76f51;
-}
+.hero-content { position:relative; z-index:2; }
+.hero h2 { font-size:60px; font-weight:700; }
+.hero p { font-size:20px; margin:20px 0; }
+.btn { background:#F4A261; color:white; padding:15px 35px; border:none; border-radius:50px; font-weight:600; cursor:pointer; transition:0.3s ease; }
+.btn:hover { background:#e76f51; }
 
 /* SECTIONS */
-section {
-    padding: 80px 10%;
-    text-align: center;
-}
+section { padding:80px 10%; text-align:center; }
+section h3 { font-size:32px; margin-bottom:20px; color:#1B4332; }
 
-section h3 {
-    font-size: 32px;
-    margin-bottom: 20px;
-    color: #1B4332;
-}
+/* COMPANY / MOVEMENT */
+.company p { max-width:700px; margin:auto; }
+.icons { display:flex; justify-content:center; gap:50px; margin-top:40px; }
+.icon-box { display:flex; flex-direction:column; align-items:center; width:150px; }
 
-.about p {
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.7;
-}
+/* MISSION & VISION */
+.mission { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:40px; }
+.mission-box { background:white; padding:30px; width:250px; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.1); transition:0.3s; }
+.mission-box:hover { transform:translateY(-10px); }
 
-/* LINEUP */
-.lineup-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 30px;
-    justify-content: center;
-    margin-top: 40px;
-}
+/* EVENTS */
+.events-container { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:40px; }
+.event-card { background:white; padding:30px; width:250px; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.1); }
 
-.artist-card {
-    background: white;
-    padding: 30px;
-    width: 250px;
-    border-radius: 15px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    transition: 0.3s;
-}
-
-.artist-card:hover {
-    transform: translateY(-10px);
-}
-
-.artist-card h4 {
-    margin-bottom: 10px;
-}
-
-/* TICKETS */
-.tickets {
-    background: #1B4332;
-    color: white;
-}
-
-.tickets .btn {
-    margin-top: 20px;
-}
+/* PRODUCTS */
+.products-container { display:flex; flex-wrap:wrap; justify-content:center; gap:30px; margin-top:40px; }
+.product-card { background:white; padding:30px; width:200px; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.1); }
 
 /* FOOTER */
-footer {
-    background: #1C1C1C;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
+footer { background:#1C1C1C; color:white; text-align:center; padding:20px; }
 
 /* RESPONSIVE */
-@media(max-width: 768px) {
-    .hero h2 {
-        font-size: 40px;
-    }
-
-    nav ul {
-        display: none;
-    }
+@media(max-width:768px) {
+  .hero h2 { font-size:40px; }
+  nav ul { display:none; }
+  .mission, .events-container, .products-container { flex-direction:column; align-items:center; }
 }
-
 </style>
 </head>
-
 <body>
 
 <!-- NAV -->
 <nav>
-    <h1>RootsFest</h1>
-    <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Lineup</a></li>
-        <li><a href="#">Tickets</a></li>
-    </ul>
+  <h1>Roots Fest™</h1>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Company</a></li>
+    <li><a href="#">Mission</a></li>
+    <li><a href="#">Events</a></li>
+    <li><a href="#">Products</a></li>
+  </ul>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
-    <div class="hero-content">
-        <h2>ROOTSFEST 2026</h2>
-        <p>Celebrating Culture • Music • Community</p>
-        <button class="btn">Get Tickets</button>
+  <div class="hero-content">
+    <h2>Roots Fest™</h2>
+    <p>Africa’s Cultural Platform for Youth, Creativity & Community</p>
+    <button class="btn">Explore the Movement</button>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section class="company">
+  <h3>About Roots Fest™</h3>
+  <p>Roots Fest™ is a culture-conscious African lifestyle company focused on youth empowerment, cultural celebration, and creative opportunity. We create platforms and opportunities for emerging creatives to thrive.</p>
+
+  <div class="icons">
+    <div class="icon-box">
+      <div style="font-size:40px;">🎤</div>
+      <p>Creative Platforms</p>
     </div>
-</section>
-
-<!-- ABOUT -->
-<section class="about">
-    <h3>About The Festival</h3>
-    <p>
-        RootsFest is a vibrant celebration of culture, music, and community.
-        Join us for an unforgettable weekend filled with live performances,
-        local food vendors, art showcases, and immersive experiences.
-    </p>
-</section>
-
-<!-- LINEUP -->
-<section>
-    <h3>Featured Artists</h3>
-    <div class="lineup-container">
-        <div class="artist-card">
-            <h4>Afro Vibes</h4>
-            <p>Afrobeat Collective</p>
-        </div>
-        <div class="artist-card">
-            <h4>Zulu Rhythm</h4>
-            <p>Traditional Fusion</p>
-        </div>
-        <div class="artist-card">
-            <h4>Urban Roots</h4>
-            <p>Hip-Hop & Soul</p>
-        </div>
+    <div class="icon-box">
+      <div style="font-size:40px;">🌍</div>
+      <p>Cultural Celebration</p>
     </div>
+    <div class="icon-box">
+      <div style="font-size:40px;">🤝</div>
+      <p>Community Engagement</p>
+    </div>
+  </div>
 </section>
 
-<!-- TICKETS -->
-<section class="tickets">
-    <h3>Get Your Tickets</h3>
-    <p>Early Bird tickets available now!</p>
-    <button class="btn">Buy Now</button>
+<!-- MISSION & VISION -->
+<section class="mission">
+  <h3>Our Mission & Vision</h3>
+  <div class="mission-box">
+    <h4>Youth Empowerment</h4>
+    <p>Providing tools, mentorship, and platforms for young creatives to succeed.</p>
+  </div>
+  <div class="mission-box">
+    <h4>Cultural Expression</h4>
+    <p>Celebrating African identity through art, music, and lifestyle.</p>
+  </div>
+  <div class="mission-box">
+    <h4>Creative Opportunities</h4>
+    <p>Supporting entrepreneurship and innovation within cultural industries.</p>
+  </div>
+</section>
+
+<!-- EVENTS (Secondary) -->
+<section class="events">
+  <h3>Upcoming Events</h3>
+  <div class="events-container">
+    <div class="event-card">
+      <h4>RootsFest Live</h4>
+      <p>Music & Culture</p>
+      <button class="btn">Details</button>
+    </div>
+    <div class="event-card">
+      <h4>Creative Workshops</h4>
+      <p>Skill-building sessions for youth</p>
+      <button class="btn">Details</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS (Tertiary) -->
+<section class="products">
+  <h3>Roots Fest™ Lifestyle Products</h3>
+  <div class="products-container">
+    <div class="product-card">
+      <h4>Signature Fragrance</h4>
+      <p>60ml Eau de Parfum</p>
+    </div>
+    <div class="product-card">
+      <h4>Branded Apparel</h4>
+      <p>Shirts & Hoodies</p>
+    </div>
+    <div class="product-card">
+      <h4>Body Care Set</h4>
+      <p>Natural Skincare</p>
+    </div>
+  </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-    <p>© 2026 RootsFest. All Rights Reserved.</p>
+  <p>Contact | Social Links | A subsidiary of Imqomoyi Group</p>
 </footer>
 
 </body>
-</html>
+      </html>
