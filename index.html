@@ -3,50 +3,239 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roots Fest™</title>
-<link rel="stylesheet" href="css/style.css">
+<title>RootsFest 2026</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FDFCDC;
+    color: #1C1C1C;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #1B4332;
+    color: white;
+}
+
+nav h1 {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://images.unsplash.com/photo-1506157786151-b8491531f063') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.btn {
+    background: #F4A261;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #e76f51;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #1B4332;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* LINEUP */
+.lineup-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.artist-card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-10px);
+}
+
+.artist-card h4 {
+    margin-bottom: 10px;
+}
+
+/* TICKETS */
+.tickets {
+    background: #1B4332;
+    color: white;
+}
+
+.tickets .btn {
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #1C1C1C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    nav ul {
+        display: none;
+    }
+}
+
+</style>
 </head>
+
 <body>
-<header>
-  <img src="images/logo.png" alt="Roots Fest Logo" class="logo">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="events.html">Events</a>
-    <a href="shop.html">Shop</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
 
+<!-- NAV -->
+<nav>
+    <h1>RootsFest</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Lineup</a></li>
+        <li><a href="#">Tickets</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
 <section class="hero">
-  <h1>Roots Fest™ – Africa’s Cultural Platform for Youth, Creativity & Community</h1>
-  <img src="images/hero.jpg" alt="Culture Image">
-</section>
-
-<section class="mission">
-  <h2>Our Mission</h2>
-  <p>Empowering youth, celebrating culture, and creating opportunities for creatives.</p>
-</section>
-
-<section class="products-preview">
-  <h2>Featured Products</h2>
-  <div class="product-grid">
-    <div class="product-card">
-      <img src="images/product1.jpg" alt="Product 1">
-      <h3>Product 1</h3>
-      <p>R350</p>
+    <div class="hero-content">
+        <h2>ROOTSFEST 2026</h2>
+        <p>Celebrating Culture • Music • Community</p>
+        <button class="btn">Get Tickets</button>
     </div>
-    <div class="product-card">
-      <img src="images/product2.jpg" alt="Product 2">
-      <h3>Product 2</h3>
-      <p>R450</p>
-    </div>
-    <!-- Add more preview products as needed -->
-  </div>
 </section>
 
+<!-- ABOUT -->
+<section class="about">
+    <h3>About The Festival</h3>
+    <p>
+        RootsFest is a vibrant celebration of culture, music, and community.
+        Join us for an unforgettable weekend filled with live performances,
+        local food vendors, art showcases, and immersive experiences.
+    </p>
+</section>
+
+<!-- LINEUP -->
+<section>
+    <h3>Featured Artists</h3>
+    <div class="lineup-container">
+        <div class="artist-card">
+            <h4>Afro Vibes</h4>
+            <p>Afrobeat Collective</p>
+        </div>
+        <div class="artist-card">
+            <h4>Zulu Rhythm</h4>
+            <p>Traditional Fusion</p>
+        </div>
+        <div class="artist-card">
+            <h4>Urban Roots</h4>
+            <p>Hip-Hop & Soul</p>
+        </div>
+    </div>
+</section>
+
+<!-- TICKETS -->
+<section class="tickets">
+    <h3>Get Your Tickets</h3>
+    <p>Early Bird tickets available now!</p>
+    <button class="btn">Buy Now</button>
+</section>
+
+<!-- FOOTER -->
 <footer>
-  <p>© 2026 Roots Fest™ | A subsidiary of Imqomoyi Group</p>
+    <p>© 2026 RootsFest. All Rights Reserved.</p>
 </footer>
+
 </body>
 </html>
